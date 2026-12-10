@@ -1,0 +1,113 @@
+EN_TRIAL_5.txt	0	64	Crime_and_punishment
+EN_TRIAL_5.txt	66	259	Crime_and_punishment
+EN_TRIAL_5.txt	261	504	Legality_Constitutionality_and_jurisprudence	Crime_and_punishment
+EN_TRIAL_5.txt	506	594	Legality_Constitutionality_and_jurisprudence	Security_and_defense
+EN_TRIAL_5.txt	596	870	Legality_Constitutionality_and_jurisprudence
+EN_TRIAL_5.txt	872	1118	Legality_Constitutionality_and_jurisprudence	Policy_prescription_and_evaluation
+EN_TRIAL_5.txt	1120	1148	Crime_and_punishment
+EN_TRIAL_5.txt	1150	1368	Legality_Constitutionality_and_jurisprudence	Crime_and_punishment
+EN_TRIAL_5.txt	1370	1586	Legality_Constitutionality_and_jurisprudence	Crime_and_punishment
+EN_TRIAL_5.txt	1588	1871	Legality_Constitutionality_and_jurisprudence	Policy_prescription_and_evaluation
+EN_TRIAL_5.txt	1873	2077	Legality_Constitutionality_and_jurisprudence	Health_and_safety	Security_and_defense
+EN_TRAIL_1.txt	0	66	Policy_prescription_and_evaluation	Economic	Health_and_safety
+EN_TRAIL_1.txt	70	568	Policy_prescription_and_evaluation	Economic	External_regulation_and_reputation	Health_and_safety
+EN_TRAIL_1.txt	574	1303	Economic	Health_and_safety	Quality_of_life	Political
+EN_TRAIL_1.txt	1307	2042	Policy_prescription_and_evaluation	Economic	Political
+EN_TRAIL_1.txt	2046	2761	Policy_prescription_and_evaluation	Economic	Health_and_safety	Quality_of_life
+EN_TRAIL_1.txt	2765	3089	Economic	Health_and_safety	Quality_of_life
+EN_TRAIL_2.txt	0	81	Legality_Constitutionality_and_jurisprudence
+EN_TRAIL_2.txt	83	313	Legality_Constitutionality_and_jurisprudence	Policy_prescription_and_evaluation	Cultural_identity
+EN_TRAIL_2.txt	315	698	Morality	Cultural_identity
+EN_TRAIL_2.txt	700	929	External_regulation_and_reputation	Political	Crime_and_punishment
+EN_TRAIL_2.txt	931	1108	Policy_prescription_and_evaluation	Crime_and_punishment
+EN_TRAIL_2.txt	1110	1147	Cultural_identity
+EN_TRAIL_2.txt	1149	1371	Policy_prescription_and_evaluation	Political	Public_opinion
+EN_TRAIL_2.txt	1373	1501	Morality	Political	Fairness_and_equality
+EN_TRAIL_2.txt	1503	1666	Political
+EN_TRAIL_2.txt	1668	1951	Political
+EN_TRAIL_2.txt	1953	2047	Political
+EN_TRAIL_2.txt	2049	2158	Cultural_identity
+EN_TRAIL_2.txt	2160	2185	
+EN_TRAIL_2.txt	2187	2513	Policy_prescription_and_evaluation	Political	Crime_and_punishment
+EN_TRAIL_2.txt	2515	2664	Morality	Public_opinion
+EN_TRAIL_2.txt	2666	2938	Political	Crime_and_punishment
+EN_TRAIL_2.txt	2940	3147	Legality_Constitutionality_and_jurisprudence	Political	Public_opinion	Fairness_and_equality
+EN_TRAIL_2.txt	3149	3274	Legality_Constitutionality_and_jurisprudence	Political	Fairness_and_equality
+EN_TRAIL_2.txt	3276	3469	Legality_Constitutionality_and_jurisprudence	Fairness_and_equality
+EN_TRAIL_2.txt	3471	3805	Crime_and_punishment
+EN_TRAIL_2.txt	3807	3822	
+EN_TRAIL_2.txt	3824	4060	Policy_prescription_and_evaluation	Morality	Public_opinion	Fairness_and_equality
+EN_TRAIL_2.txt	4062	4343	Morality	Crime_and_punishment
+EN_TRAIL_2.txt	4345	4541	Legality_Constitutionality_and_jurisprudence	Morality
+EN_TRAIL_2.txt	4543	4575	Crime_and_punishment
+EN_TRAIL_2.txt	4577	4802	Legality_Constitutionality_and_jurisprudence	Public_opinion	Crime_and_punishment
+EN_TRAIL_2.txt	4804	4939	Morality	Crime_and_punishment
+EN_TRAIL_2.txt	4941	5131	Legality_Constitutionality_and_jurisprudence	Crime_and_punishment
+EN_TRAIL_2.txt	5133	5257	Quality_of_life	Crime_and_punishment
+EN_TRAIL_2.txt	5259	5405	Morality	Crime_and_punishment
+EN_TRAIL_2.txt	5407	5503	Policy_prescription_and_evaluation	Crime_and_punishment
+EN_TRAIL_3.txt	0	71	Legality_Constitutionality_and_jurisprudence	Morality	Security_and_defense	Political
+EN_TRAIL_3.txt	73	235	Legality_Constitutionality_and_jurisprudence	Security_and_defense	Political
+EN_TRAIL_3.txt	237	397	Legality_Constitutionality_and_jurisprudence	Policy_prescription_and_evaluation	Morality	Security_and_defense
+EN_TRAIL_3.txt	399	569	Legality_Constitutionality_and_jurisprudence	Policy_prescription_and_evaluation
+EN_TRAIL_3.txt	571	594	
+EN_TRAIL_3.txt	596	677	Policy_prescription_and_evaluation	Political
+EN_TRAIL_3.txt	679	868	Policy_prescription_and_evaluation	Security_and_defense	Political
+EN_TRAIL_3.txt	870	1037	Policy_prescription_and_evaluation	Political
+EN_TRAIL_3.txt	1039	1070	Political
+EN_TRAIL_3.txt	1072	1207	Political
+EN_TRAIL_3.txt	1209	1480	Political
+EN_TRAIL_3.txt	1482	1717	Policy_prescription_and_evaluation	Security_and_defense	Political
+EN_TRAIL_3.txt	1719	1961	Policy_prescription_and_evaluation	Political
+EN_TRAIL_3.txt	1963	2110	Legality_Constitutionality_and_jurisprudence	Political
+EN_TRAIL_3.txt	2112	2370	Legality_Constitutionality_and_jurisprudence	Policy_prescription_and_evaluation	Security_and_defense
+EN_TRAIL_3.txt	2372	2505	Political	Public_opinion
+EN_TRAIL_3.txt	2507	2648	Security_and_defense	Political
+EN_TRAIL_3.txt	2650	2895	Legality_Constitutionality_and_jurisprudence	Policy_prescription_and_evaluation	Security_and_defense
+EN_TRAIL_3.txt	2897	2916	
+EN_TRAIL_3.txt	2918	3282	Political	Public_opinion	Fairness_and_equality
+EN_TRAIL_3.txt	3284	3434	Political	Public_opinion
+EN_TRAIL_3.txt	3436	3707	Legality_Constitutionality_and_jurisprudence	Security_and_defense	Political
+EN_TRAIL_3.txt	3709	3858	Legality_Constitutionality_and_jurisprudence	Security_and_defense	Political
+EN_TRAIL_3.txt	3860	4055	Legality_Constitutionality_and_jurisprudence	Political
+EN_TRAIL_3.txt	4057	4407	Legality_Constitutionality_and_jurisprudence
+EN_TRAIL_3.txt	4409	4590	Legality_Constitutionality_and_jurisprudence	Security_and_defense
+EN_TRAIL_3.txt	4592	4796	Legality_Constitutionality_and_jurisprudence	Public_opinion
+EN_TRIAL_4.txt	0	62	Health_and_safety
+EN_TRIAL_4.txt	64	215	Economic	Health_and_safety
+EN_TRIAL_4.txt	217	474	Economic	Health_and_safety
+EN_TRIAL_4.txt	476	675	Policy_prescription_and_evaluation	External_regulation_and_reputation	Health_and_safety	Political
+EN_TRIAL_4.txt	677	968	Economic	Health_and_safety	Political
+EN_TRIAL_4.txt	970	1193	Health_and_safety	Quality_of_life	Political
+EN_TRIAL_4.txt	1195	1390	Economic	External_regulation_and_reputation	Health_and_safety
+EN_TRIAL_4.txt	1392	1659	Economic	Health_and_safety
+EN_TRIAL_4.txt	1661	1888	Health_and_safety
+EN_TRIAL_4.txt	1890	1990	
+EN_TRIAL_4.txt	1992	2210	Economic	Health_and_safety	Political
+EN_TRIAL_4.txt	2212	2400	Economic	Health_and_safety
+EN_TRIAL_4.txt	2402	2479	Health_and_safety
+EN_TRIAL_4.txt	2481	2507	
+EN_TRIAL_4.txt	2509	2684	Economic	Political
+EN_TRIAL_4.txt	2686	2818	Economic	Political
+EN_TRIAL_4.txt	2820	3096	Health_and_safety	Political
+EN_TRIAL_4.txt	3098	3126	
+EN_TRIAL_4.txt	3128	3328	Health_and_safety	Political
+EN_TRIAL_4.txt	3330	3819	Economic
+EN_TRIAL_4.txt	3821	4153	Economic
+EN_TRIAL_4.txt	4155	4225	Health_and_safety
+EN_TRIAL_4.txt	4227	4617	Health_and_safety
+EN_TRIAL_4.txt	4619	4789	Health_and_safety
+EN_TRIAL_4.txt	4791	4887	Economic
+EN_TRIAL_4.txt	4889	4973	Economic
+EN_TRIAL_4.txt	4975	5220	Economic
+EN_TRIAL_4.txt	5222	5266	Health_and_safety
+EN_TRIAL_4.txt	5268	5407	Health_and_safety
+EN_TRIAL_4.txt	5409	5593	Health_and_safety
+EN_TRIAL_4.txt	5595	5923	Economic	Capacity_and_resources
+EN_TRIAL_4.txt	5925	6066	Political
+EN_TRIAL_4.txt	6068	6324	Economic
+EN_TRIAL_4.txt	6326	6590	Economic	Health_and_safety
+EN_TRIAL_4.txt	6592	6741	Political
+EN_TRIAL_4.txt	6743	6881	Health_and_safety
+EN_TRIAL_4.txt	6883	7027	External_regulation_and_reputation	Political	Public_opinion
+EN_TRIAL_4.txt	7029	7342	Political

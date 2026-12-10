@@ -1,0 +1,5 @@
+EN_TRAIL_1.png	Political
+EN_TRIAL_5.png	Public_opinion
+EN_TRIAL_4.png	Political
+EN_TRAIL_2.png	Legality_Constitutionality_and_jurisprudence	Political	Policy_prescription_and_evaluation
+EN_TRAIL_3.png

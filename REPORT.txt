@@ -1,0 +1,12 @@
+NUMBER OF SOURCE DOCUMENTS: 10
+NUMBER OF CURATED DOCS EITHER FINISHED OR IN PROGRESS VISIBLE: 10
+NUMBER OF FINISHED CURATED DOCS VISIBLE: 10
+PERCENTAGE LIKELY ACCOMPLISHED: 100.00
+EN_TRAIL_2.txt: [WARNING] Framing Label is not part of the SemeEval 2027 task (the annotation will be ignored): Other
+EN_TRAIL_2.txt: [WARNING] Framing Label is not part of the SemeEval 2027 task (the annotation will be ignored): Other
+EN_TRAIL_3.txt: [WARNING] Framing Label is not part of the SemeEval 2027 task (the annotation will be ignored): Other
+EN_TRAIL_3.txt: [WARNING] Framing Label is not part of the SemeEval 2027 task (the annotation will be ignored): Other
+EN_TRIAL_4.txt: [WARNING] Framing Label is not part of the SemeEval 2027 task (the annotation will be ignored): Other
+EN_TRIAL_4.txt: [WARNING] Framing Label is not part of the SemeEval 2027 task (the annotation will be ignored): Other
+EN_TRIAL_4.txt: [WARNING] Framing Label is not part of the SemeEval 2027 task (the annotation will be ignored): Other
+AVERAGE LENGTH OF A CURATED TEXT DOCUMENT: 714.2 words.
